@@ -7,7 +7,7 @@
   &nbsp; · &nbsp; Windows x64 / macOS（Apple 芯片与 Intel）
 </p>
 
-[![荷花塘、冰晶泉、红枫潭、星月湖和珊瑚海](https://raw.githubusercontent.com/PerryKum/RippleFishing/refs/heads/main/docs/regions.png)](https://www.perrykum.top/apps/ripple-fishing/#how)
+[![荷花塘、冰晶泉、红枫潭、星月湖和珊瑚海](https://cdn.jsdelivr.net/gh/PerryKum/RippleFishing@170e430f18047f5aad83dc91c5eedacd8b2f2afe/docs/regions.png)](https://www.perrykum.top/apps/ripple-fishing/#how)
 
 ## 写完一封邮件，荷花塘升了一级
 
@@ -22,7 +22,7 @@
 ## 第一竿，试试只用空格键
 
 <p align="center">
-  <img src="docs/cast.gif" width="456" alt="小钓手抛竿，黄色叹号出现后提竿，用绿条跟住鱼，钓起一条彩星琉金">
+  <img src="https://cdn.jsdelivr.net/gh/PerryKum/RippleFishing@170e430f18047f5aad83dc91c5eedacd8b2f2afe/docs/cast.gif" width="456" alt="小钓手抛竿，黄色叹号出现后提竿，用绿条跟住鱼，钓起一条彩星琉金">
 </p>
 
 1. **抛竿**　点一下鱼塘，或在游戏里按一下 <kbd>空格</kbd>。小钓手会自己走到岸边。
@@ -48,7 +48,7 @@
 ## 找找看，刚才那条琉金游到哪儿了？
 
 <p align="center">
-  <img src="docs/aquarium.webp" width="748" alt="星空深海水族箱里，琉金和伙伴们游过沉船、珍珠贝与红珊瑚">
+  <img src="https://cdn.jsdelivr.net/gh/PerryKum/RippleFishing@170e430f18047f5aad83dc91c5eedacd8b2f2afe/docs/aquarium.webp" width="748" alt="星空深海水族箱里，琉金和伙伴们游过沉船、珍珠贝与红珊瑚">
 </p>
 
 <details>
