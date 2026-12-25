@@ -7,7 +7,7 @@
   &nbsp; · &nbsp; Windows x64 / macOS（Apple 芯片与 Intel）
 </p>
 
-[![荷花塘、冰晶泉、红枫潭、星月湖和珊瑚海](docs/regions.png)](https://www.perrykum.top/apps/ripple-fishing/#how)
+[![荷花塘、冰晶泉、红枫潭、星月湖和珊瑚海](https://raw.githubusercontent.com/PerryKum/RippleFishing/refs/heads/main/docs/regions.png)](https://www.perrykum.top/apps/ripple-fishing/#how)
 
 ## 写完一封邮件，荷花塘升了一级
 
